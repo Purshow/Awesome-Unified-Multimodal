@@ -11,6 +11,7 @@
 ---
 
 ## 📑 Table of Contents
+- [2026](#2026)
 - [2025](#2025)
 - [2024](#2024)
 - [2023](#2023)
@@ -18,6 +19,10 @@
 ---
 
 ## 📄 Papers
+
+### 2026
+
+- **[2026-10-23] Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model** [![Static Badge](https://img.shields.io/badge/2610.32177-red?logo=arxiv)](https://arxiv.org/abs/2610.32177) [![Static Badge](https://img.shields.io/badge/Psi--0.6-black?logo=github)](https://github.com/neuroailab/psi-0.6)
 
 ### 2025
 
